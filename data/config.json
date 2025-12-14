@@ -1,0 +1,15 @@
+{
+  "isOpen": false,
+  "season": "Season 1",
+  "dates": {
+    "start": "Jan 1",
+    "review": "Feb 20",
+    "end": "Mar 01"
+  },
+  "currentStage": "review",
+  "roles": {
+    "helper": "CLOSED",
+    "builder": "CLOSED",
+    "developer": "CLOSED"
+  }
+}
